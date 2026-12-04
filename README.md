@@ -5,13 +5,14 @@
 <h3>Yo skill le ke garcha:</h3>
 <ul>
 <li>Video script Hook, Problem, Solution, CTA format ma lekhcha</li>
-Simple Nepali (Roman letters) ma English words mix garera, tapai le bhaneko jastai
-Short Reel/Shorts (30-45 sec) ra YouTube (3-5 min) dubai ko lagi
-Har script ma voiceover, on-screen text, ra visual idea dincha
-Sath ma 2 ota alternative hook dincha
+<li>Simple Nepali (Roman letters) ma English words mix garera, tapai le bhaneko jastai</li>
+<li>Short Reel/Shorts (30-45 sec) ra YouTube (3-5 min) dubai ko lagi</li>
+<li>Har script ma voiceover, on-screen text, ra visual idea dincha </li>
+<li>Sath ma 2 ota alternative hook dincha</li>
 </ul>
-Use garne tarika: topic matra bhannus, jastai:
 
-"AI le time kasari bachaucha bhanera Reel script lekhdeu"
-"YouTube ko lagi 5 min ko script, topic: free video editing tools"
-
+<h3>Use garne tarika: topic matra bhannus, jastai:</h3>
+<ul>
+<li>"AI le time kasari bachaucha bhanera Reel script lekhdeu"</li>
+<li>"YouTube ko lagi 5 min ko script, topic: free video editing tools"</li>
+</ul>
